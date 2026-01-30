@@ -6,27 +6,41 @@ A pet adoption platform built with the MERN stack (MongoDB, Express, React, Node
 # Features
 
 -*Add Pets* - Submit new pets to the shelter 
+
 -*View All Pets* - Browse all available pets
+
 -*Pet Details* - View comprehensive information about each pet
+
 -*Edit Pets* - Update pet information 
+
 -*Adopt Pets* - Removes pets from the database when they find a home
+
 -*Like System* - Show love to pets with by pressing the like button
+
 -*Real-time Validation* - Form validation with helpful error messages
+
 -*Toast Notifications* - Success or error notifications for user actions
+
 -*Responsive Design* - Works on desktop, tablet, and mobile devices
 
 ## Technologies Used
 
 # Frontend
 -*React* - UI library
+
 -*React Router* - Client-side routing
+
 -*Axios* - HTTP requests
+
 -*CSS3* - Custom styling with animations
 
 # Backend
 -**Node.js* - Runtime environment
+
 -*Express.js* - Web framework
+
 -*MongoDB* - NoSQL database
+
 -*Mongoose* - ODM for MongoDB
 
 # Project Structure
