@@ -29,13 +29,6 @@ A pet adoption platform built with the MERN stack (MongoDB, Express, React, Node
 -*MongoDB* - NoSQL database
 -*Mongoose* - ODM for MongoDB
 
-## 📋 Prerequisites
-
-Before you begin, ensure you have the following installed:
-- **Node.js** (v14 or higher)
-- **npm** or **yarn**
-- **MongoDB** (running locally on port 27017)
-
 # Project Structure
 
 ```
